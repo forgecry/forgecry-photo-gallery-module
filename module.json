@@ -1,0 +1,8 @@
+{
+  "id": "photo-gallery",
+  "name": "Photo Gallery",
+  "description": "High-detail screenshot and photo gallery with grid/masonry, lightbox, zoom, filtering, search, sort and drag-to-reorder.",
+  "prompt": "Build a high-detail Screenshot/Photo Gallery mounted as a native tab in the Tools overlay: grid + masonry layout toggle, lightbox with prev/next and keyboard nav, per-image metadata, zoom/pan, tag/folder filtering, search, copy-path and copy-image, sort by name/date/size, drag-to-reorder, empty-state, dark neon aesthetic, persisted state.",
+  "ui": ["panel.js"],
+  "enabled": true
+}
